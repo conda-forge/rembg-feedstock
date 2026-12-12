@@ -1,5 +1,5 @@
 {% set name = "rembg" %}
-{% set version = "2.0.91" %}
+{% set version = "2.0.92" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/rembg-{{ version }}.tar.gz
-  sha256: 646526531ded2bebe042840698bf0ecf079b5f7c59805a070e5ec2a4756eb56c
+  sha256: 439f4406e8930cc0bbce0ee3b5c98c002f31a7bc285ad3c8bdefb54478765143
 
 build:
   entry_points:
