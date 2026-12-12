@@ -1,6 +1,6 @@
 {% set name = "rembg" %}
 {% set version = "2.0.92" %}
-{% set python_min = "3.11" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
