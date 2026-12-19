@@ -24,36 +24,30 @@ requirements:
     - poetry-core >=1.0.0
     - poetry-dynamic-versioning >=1.0.0,<2.0.0
   run:
-    - jsonschema
+    - certifi
+    - fastjsonschema
     - numpy
     - onnxruntime
-    - opencv
     - pillow
-    - pooch
     - pymatting
     - python >={{ python_min }},<4.0
-    - scikit-image        # Not imported
     - scipy
     - tqdm
     # Optional for CLI extras
     - aiohttp
-    - asyncer
     - click
     - fastapi
-    - filetype
     - gradio
     - python-multipart
-    - starlette           # Imported but not in requirements
+    - starlette
     - uvicorn
     - watchdog
 
 test:
   imports:
-    - cv2
     - rembg
   commands:
     - pip list
-    # - pip check  # Fails due to opencv
     - rembg --help
   requires:
     - pip
